@@ -110,6 +110,7 @@ A curated list of projects and resources utilizing the Solana Virtual Machine (S
 | Yona Network | Bitcoin L2 using SVM technology | Development | N/A |
 | SolanaVM | SVM implementation | Development | N/A |
 | Sphere | SVM scaling solution | Development | N/A |
+| Solieum | Solana-compatible Layer 2 that settles to Solana; public devnet open, Solana programs and tools work unchanged. | Development | [Website](https://solieum.com), [Docs](https://solieum.com/developers), [GitHub](https://github.com/Solieum), [Twitter](https://x.com/solieum) |
 | Moonwalk | SVM implementation | Development | N/A |
 
 ## Solana Validator Implementations
