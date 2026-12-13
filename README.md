@@ -231,6 +231,8 @@ A curated list of current Solana validator implementations, including both prima
 | Ironforge | High-performance RPC infrastructure with real-time streaming | RPCs, API, Infrastructure | [Website](https://ironforge.cloud) |
 | Shyft | Comprehensive Solana APIs with built-in indexing and analytics | API, Developer Tools, Analytics | [Website](https://shyft.to), [Docs](https://docs.shyft.to) |
 | SolanaFM | Advanced blockchain explorer and analytics platform | API, Explorer, Analytics | [Website](https://solana.fm) |
+| Holosol SuperRPC | Zero-signup 14-chain Solana and EVM RPC, WSS, and Yellowstone gRPC gateway with 100x+ limits, x402 v2, and Zero-SDK /x402/claim session URLs | RPCs, API, x402, MCP, Infrastructure | [Website](https://holosol.xyz), [GitHub](https://github.com/staccDOTsol/holosol-iaas) |
+| FTL | Real-time 37-DEX Solana LP firehose, Anchor IDL researcher, and non-custodial atomic lp-zap v4 composer | DeFi, LP, Analytics, Composer | [Website](https://ftl.holosol.xyz), [GitHub](https://github.com/staccDOTsol/ftl) |
 
 ### Specialized Tools
 
