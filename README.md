@@ -249,7 +249,7 @@ A curated list of current Solana validator implementations, including both prima
 | Bonfida | Suite of tools including domain names, DEX, and analytics for Solana | TypeScript, dApps, Tools | [Website](https://bonfida.org), [GitHub](https://github.com/Bonfida) |
 | Step Finance | Portfolio management and analytics platform for Solana | TypeScript, dApps, Analytics | [Website](https://step.finance), [GitHub](https://github.com/step-finance) |
 | Switchboard | Decentralized oracle network for Solana | Rust, Programs, Oracles | [Website](https://switchboard.xyz), [GitHub](https://github.com/switchboard-xyz) |
-| OpenGrid | Non-custodial automated Solana grid trading via Jupiter, with free Solana paper trading grid bots and a hosted MCP server for AI agents | TypeScript, dApps, Trading, MCP | [Website](https://opengrid.us), [GitHub](https://github.com/aidenrichtwitter-glitch/solana-jupiter-grid-bot) |
+| OpenGrid | Non-custodial automated trading platform, with Solana grid trading via Jupiter, free Solana paper trading grid bots, and a hosted MCP server for AI agents | TypeScript, dApps, Trading, MCP | [Website](https://opengrid.us), [GitHub](https://github.com/aidenrichtwitter-glitch/solana-jupiter-grid-bot), [MCP](https://mcp.opengrid.us/mcp) |
 
 ## Research and Documentation
 
